@@ -1,0 +1,1 @@
+ALTER TABLE `attendees` ADD `qrImage` text;
